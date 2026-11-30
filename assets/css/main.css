@@ -1945,6 +1945,17 @@ section,
 .sessions .tag-agents { --tag: #0f9aa8; }
 .sessions .tag-society { --tag: #DF7162; }
 
+/* Marks sessions that include poster presentations; outlined so it reads as distinct from topic tags */
+.sessions .tag-poster {
+  --tag: #495057;
+  background: transparent;
+  border-style: dashed;
+}
+
+.sessions .tag-poster i {
+  margin-right: 3px;
+}
+
 /*--------------------------------------------------------------
 # Organisers Section
 --------------------------------------------------------------*/
@@ -2140,6 +2151,18 @@ section,
   border-color: color-mix(in srgb, var(--accent-color), transparent 50%);
   border-left-color: var(--accent-color);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.07);
+}
+
+.posters .poster-board {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 10px;
+  border-radius: 50px;
+  font-size: calc(12.5px * var(--font-scale));
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
 }
 
 .posters .poster-card h4 {
